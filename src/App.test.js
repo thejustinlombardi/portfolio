@@ -21,6 +21,7 @@ test('renders all editorial sections and accessible landmarks', () => {
   expect(screen.getByRole('img', { name: /Justin Lombardi/ })).toBeInTheDocument();
   expect(screen.getByRole('link', { name: /Visit Lumbopoetry/ })).toHaveAttribute('href', 'https://lumbopoetry.com');
   expect(screen.queryByRole('form')).not.toBeInTheDocument();
+  expect(document.querySelector('a[href*="github.com"]')).not.toBeInTheDocument();
 });
 
 test('mobile navigation toggles and closes when selecting a section', () => {

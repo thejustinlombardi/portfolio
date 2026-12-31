@@ -9,7 +9,6 @@ const links = [
   ['Contact', 'contact'],
 ];
 const linkedin = 'https://www.linkedin.com/in/justin-lombardi';
-const github = 'https://github.com/thejustinlombardi';
 const poetry = 'https://lumbopoetry.com';
 
 function SectionJump() {
@@ -114,7 +113,6 @@ function Work() {
             ['Technology & governance', 'Bringing together technical curiosity and the questions of trust, risk and accountability.'],
             ['Learning & research', 'Continuing to explore how privacy law, emerging technology and people intersect.'],
           ].map(([title, desc]) => <article className="practice-item" key={title}><h3>{title}</h3><p>{desc}</p></article>)}
-          <a className="text-link" href={github}>Explore my software projects on GitHub <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
@@ -188,7 +186,6 @@ function Contact() {
         <div className="contact-links">
           <a href={linkedin}>Professional inquiries <span>LinkedIn ↗</span></a>
           <a href={poetry}>Writing &amp; creative inquiries <span>Lumbopoetry ↗</span></a>
-          <a href={github}>Software &amp; projects <span>GitHub ↗</span></a>
         </div>
       </div>
     </section>
@@ -204,7 +201,7 @@ function Footer() {
           <summary>Privacy &amp; accessibility</summary>
           <p>This site does not add analytics, advertising trackers, embedded third-party content or a contact form. The hosting provider may keep technical logs. External links take you to sites with their own privacy practices. For accessibility feedback, reach out through <a href={linkedin}>LinkedIn</a>.</p>
         </details>
-        <div className="footer-links"><a href={linkedin}>LinkedIn</a><a href={github}>GitHub</a><a href={poetry}>Lumbopoetry</a></div>
+        <div className="footer-links"><a href={linkedin}>LinkedIn</a><a href={poetry}>Lumbopoetry</a></div>
       </div>
     </footer>
   );
