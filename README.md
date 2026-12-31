@@ -24,3 +24,25 @@ This is my portfolio! I want to showcase some different styling and more of myse
 **Reference List:**
 
 - AI Portraits App
+
+## Editorial redesign (draft)
+
+The redesign is a responsive, single-page React portfolio with legacy URL redirects and locally served imagery. It is intended for review, not deployment.
+
+To preview locally:
+
+```sh
+npm ci
+npm start
+```
+
+To validate:
+
+```sh
+CI=true npm test -- --watchAll=false --runInBand
+npm run build
+```
+
+The original components are retained for reference but are not loaded by the redesign. The portrait is adapted from the existing site's About page for local delivery (optimized WebP with metadata removed). No external fonts, analytics, project API calls, or contact form submissions are included. Professional inquiries currently link to LinkedIn; creative inquiries point to Lumbopoetry. The current résumé, verified role and career details, and preferred contact handling are follow-up content decisions.
+
+Do not merge or run the deployment script until the owner approves launch.
