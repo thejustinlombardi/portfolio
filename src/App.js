@@ -73,7 +73,7 @@ function Hero() {
         </div>
       </div>
       <figure className="portrait">
-        <img src={process.env.PUBLIC_URL + '/images/justin-lombardi.webp'} width="1000" height="1333" alt="Justin Lombardi in a gray cardigan and glasses" />
+        <img src={process.env.PUBLIC_URL + '/images/justin-lombardi.webp'} width="1365" height="2048" alt="Black-and-white portrait of Justin Lombardi smiling beside a window" />
         <figcaption><span>Justin Lombardi</span><span>Privacy &amp; creativity</span></figcaption>
       </figure>
     </section>
