@@ -129,7 +129,6 @@ function Creative() {
       <div className="creative-grid">
         <article className="literary-feature">
           <div className="literary-inner">
-            <p className="eyebrow">Independent literary brand</p>
             <div>
               <h3>Lumbopoetry</h3>
               <p className="literary-tagline">Words for the unfinished.</p>
