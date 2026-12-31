@@ -47,3 +47,12 @@ test('old resume and project links still resolve to the new portfolio', () => {
   show('/home/projects/example');
   expect(screen.getByRole('heading', { name: /Technology with/ })).toBeInTheDocument();
 });
+
+
+test('the subtle footer Easter egg opens the original Simon game', () => {
+  show();
+  const egg = screen.getByRole('link', { name: /Play my original Simon memory game/ });
+  expect(egg).toHaveAttribute('href', 'https://thejustinlombardi.github.io/simon-browser-game/');
+  expect(egg).toHaveAttribute('target', '_blank');
+  expect(egg).toHaveAttribute('rel', 'noopener noreferrer');
+});

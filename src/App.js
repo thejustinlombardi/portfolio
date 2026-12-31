@@ -10,6 +10,7 @@ const links = [
 ];
 const linkedin = 'https://www.linkedin.com/in/justin-lombardi';
 const poetry = 'https://lumbopoetry.com';
+const simonGame = 'https://thejustinlombardi.github.io/simon-browser-game/';
 
 function SectionJump() {
   const { hash } = useLocation();
@@ -199,7 +200,13 @@ function Footer() {
           <summary>Privacy &amp; accessibility</summary>
           <p>This site does not add analytics, advertising trackers, embedded third-party content or a contact form. The hosting provider may keep technical logs. External links take you to sites with their own privacy practices. For accessibility feedback, reach out through <a href={linkedin}>LinkedIn</a>.</p>
         </details>
-        <div className="footer-links"><a href={linkedin}>LinkedIn</a><a href={poetry}>Lumbopoetry</a></div>
+        <div className="footer-links">
+          <a href={linkedin}>LinkedIn</a><a href={poetry}>Lumbopoetry</a>
+          <a className="easter-egg" href={simonGame} target="_blank" rel="noopener noreferrer"
+            aria-label="Play my original Simon memory game (opens in a new tab)" title="A little throwback: play Simon">
+            <span className="easter-egg-mark" aria-hidden="true"><span /><span /><span /><span /></span>
+          </a>
+        </div>
       </div>
     </footer>
   );

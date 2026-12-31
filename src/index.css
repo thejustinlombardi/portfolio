@@ -101,7 +101,15 @@ p {max-width:64ch}
 .contact-links a:hover,.contact-links a:hover span {color:var(--rust)}
 .footer-inner {display:flex;align-items:flex-start;justify-content:space-between;gap:30px;flex-wrap:wrap;padding-top:39px;padding-bottom:39px}
 .footer-inner p {color:var(--muted);font-size:.85rem;margin-top:9px;max-width:40ch}
-.footer-links {display:flex;gap:18px;flex-wrap:wrap;font-size:.88rem}
+.footer-links {display:flex;align-items:center;gap:18px;flex-wrap:wrap;font-size:.88rem}
+.easter-egg {display:inline-grid;place-items:center;width:44px;height:44px;margin:-7px -8px -7px 0;border-radius:4px}
+.easter-egg-mark {display:grid;grid-template-columns:repeat(2,7px);grid-template-rows:repeat(2,7px);gap:3px}
+.easter-egg-mark span {border-radius:2px;background:#a4523c}
+.easter-egg-mark span:nth-child(2) {background:#65826c}
+.easter-egg-mark span:nth-child(3) {background:#a5893c}
+.easter-egg-mark span:nth-child(4) {background:#406887}
+.easter-egg:hover,.easter-egg:focus-visible {background:#eae4d8}
+.easter-egg:hover .easter-egg-mark,.easter-egg:focus-visible .easter-egg-mark {transform:scale(1.15)}
 .footer-links a:hover,.privacy-note a:hover {text-decoration:underline}
 .privacy-note {font-size:.87rem;max-width:420px}
 .privacy-note summary {cursor:pointer;min-height:32px}
