@@ -43,7 +43,7 @@ function Header() {
     <header className="site-header">
       <div className="nav-shell">
         <Link className="wordmark" to="/" onClick={() => { setOpen(false); window.scrollTo(0, 0); }}>
-          Justin Lombardi<span className="wordmark-dot">.</span>
+          Justin Lombardi
         </Link>
         <button id="menu-toggle" className="menu-toggle" aria-controls="site-nav" aria-expanded={open}
           onClick={() => setOpen(!open)}>
@@ -63,8 +63,7 @@ function Hero() {
   return (
     <section className="hero section-shell" aria-labelledby="intro">
       <div className="hero-copy">
-        <p className="eyebrow"><span className="small-line" /> New York City</p>
-        <h1 id="intro">A curious mind.<br /> A <em>creative life.</em></h1>
+        <h1 id="intro">A curious mind<br /> A <em>creative life</em></h1>
         <p className="hero-lede">Hi, I'm Justin. I'm a privacy professional, writer and lifelong creative exploring the intersection of people, technology and storytelling.</p>
         <div className="hero-actions">
           <Link className="button primary" to="/#professional">Explore my work</Link>
@@ -73,7 +72,6 @@ function Hero() {
       </div>
       <figure className="portrait">
         <img src={process.env.PUBLIC_URL + '/images/justin-lombardi.webp'} width="1365" height="2048" alt="Black-and-white portrait of Justin Lombardi smiling beside a window" />
-        <figcaption><span>Justin Lombardi</span><span>Privacy &amp; creativity</span></figcaption>
       </figure>
     </section>
   );
@@ -84,10 +82,10 @@ function About() {
     <section className="about section-shell section-space" id="about" tabIndex={-1} aria-labelledby="about-title">
       <div className="section-aside"><p className="eyebrow">About me</p></div>
       <div>
-        <h2 id="about-title">I've never been <em>just one thing.</em></h2>
+        <h2 id="about-title">I've never been <em>just one thing</em></h2>
         <div className="about-body">
           <p>I was born in Philadelphia, began my career in music, and moved to Los Angeles to work in television and film. Curiosity took me in another direction: computer science, software engineering and, ultimately, privacy.</p>
-          <p>Today, I call New York City home. My work and my creative life are connected by the same interests: understanding people, asking better questions and making something meaningful.</p>
+          <p>Philadelphia is still home, no matter where I live, and I'll always be a Philly sports fan. My work and my creative life are connected by the same interests: understanding people, asking better questions and making something meaningful.</p>
         </div>
         <div className="journey" aria-label="My career journey">
           {['Music & film', 'Software engineering', 'Privacy & technology', 'Writing & creativity'].map((item) => <span key={item}>{item}</span>)}
@@ -103,7 +101,7 @@ function Work() {
       <div className="section-shell section-space work-inner">
         <div className="section-heading">
           <p className="eyebrow"><span className="small-line" /> Professional</p>
-          <h2 id="work-title">Technology with<br /> people in mind.</h2>
+          <h2 id="work-title">Technology with<br /> people in mind</h2>
           <p>My background in software engineering informs how I approach privacy: understanding the technology, the people it affects and the practical decisions behind it.</p>
           <a className="text-link" href={linkedin}>Explore my professional background <span aria-hidden="true">↗</span></a>
         </div>
@@ -124,7 +122,7 @@ function Creative() {
     <section className="creative section-shell section-space" id="creative" tabIndex={-1} aria-labelledby="creative-title">
       <div className="section-heading creative-intro">
         <p className="eyebrow"><span className="small-line" /> Creative</p>
-        <h2 id="creative-title">Making things<br /> that <em>mean something.</em></h2>
+        <h2 id="creative-title">Making things<br /> that <em>mean something</em></h2>
         <p>Writing, music and storytelling are ways I make sense of the world. This is a small window into the things I create.</p>
       </div>
       <div className="creative-grid">
@@ -162,7 +160,7 @@ function Now() {
     <section className="now section-shell section-space" id="now" tabIndex={-1} aria-labelledby="now-title">
       <div className="section-aside"><p className="eyebrow">Now</p></div>
       <div className="now-main">
-        <h2 id="now-title">The things I'm <em>making space for.</em></h2>
+        <h2 id="now-title">The things I'm <em>making space for</em></h2>
         <p>Life is a work in progress. Here are the interests and projects I'm giving my time to right now.</p>
         <ul className="now-list">
           <li><h3>Privacy &amp; technology</h3><span>Developing my professional perspective and continuing to learn.</span></li>
@@ -180,7 +178,7 @@ function Contact() {
       <div className="section-shell section-space contact-inner">
         <div>
           <p className="eyebrow"><span className="small-line" /> Contact</p>
-          <h2 id="contact-title">Let's <em>connect.</em></h2>
+          <h2 id="contact-title">Let's <em>connect</em></h2>
           <p>I'm always happy to connect about privacy, technology, creative work or a good idea.</p>
         </div>
         <div className="contact-links">
@@ -196,7 +194,7 @@ function Footer() {
   return (
     <footer className="site-footer">
       <div className="section-shell footer-inner">
-        <div><Link className="wordmark" to="/" onClick={() => window.scrollTo(0, 0)}>Justin Lombardi<span className="wordmark-dot">.</span></Link><p>© {new Date().getFullYear()} Justin Lombardi</p></div>
+        <div><Link className="wordmark" to="/" onClick={() => window.scrollTo(0, 0)}>Justin Lombardi</Link><p>© {new Date().getFullYear()} Justin Lombardi</p></div>
         <details className="privacy-note">
           <summary>Privacy &amp; accessibility</summary>
           <p>This site does not add analytics, advertising trackers, embedded third-party content or a contact form. The hosting provider may keep technical logs. External links take you to sites with their own privacy practices. For accessibility feedback, reach out through <a href={linkedin}>LinkedIn</a>.</p>

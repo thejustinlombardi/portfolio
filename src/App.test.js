@@ -15,13 +15,18 @@ function show(path = '/') {
 
 test('renders all editorial sections and accessible landmarks', () => {
   show();
-  expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('A curious mind. A creative life.');
+  expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('A curious mind A creative life');
   expect(screen.getByRole('navigation', { name: 'Primary navigation' })).toBeInTheDocument();
   expect(screen.getByRole('main')).toBeInTheDocument();
   expect(screen.getByRole('img', { name: /Justin Lombardi/ })).toBeInTheDocument();
   expect(screen.getByRole('link', { name: /Visit Lumbopoetry/ })).toHaveAttribute('href', 'https://lumbopoetry.com');
   expect(screen.queryByRole('form')).not.toBeInTheDocument();
   expect(document.querySelector('a[href*="github.com"]')).not.toBeInTheDocument();
+  expect(screen.queryByText(/New York City/)).not.toBeInTheDocument();
+  expect(screen.getByText(/Philadelphia is still home/)).toBeInTheDocument();
+  expect(document.querySelector('.portrait figcaption')).not.toBeInTheDocument();
+  expect(screen.getAllByRole('link', { name: 'Justin Lombardi', exact: true })).toHaveLength(2);
+  expect(screen.getAllByRole('heading').every(heading => !heading.textContent.trim().endsWith('.'))).toBe(true);
 });
 
 test('mobile navigation toggles and closes when selecting a section', () => {
